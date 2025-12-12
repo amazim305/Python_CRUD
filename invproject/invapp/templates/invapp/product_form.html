@@ -1,0 +1,15 @@
+{% extends "invapp/layout.html" %}
+
+{% block title %} Home {% endblock %}
+
+{% block content %} 
+<h1 class="text-center">
+    Product Form
+</h1>
+<form action="" method="POST" class="jumbotron">
+{% csrf_token %}
+{{form}}
+<button type="submit"> Save Product</button>
+</form>
+
+{% endblock %}

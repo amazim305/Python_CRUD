@@ -1,0 +1,15 @@
+{% extends "invapp/layout.html" %}
+
+
+{% block title %} Delete Product {% endblock %}
+
+{% block content %}
+<h class="text-center">Are You Sure You went delate This Product?</h>
+<form action="" method="post" class="text-center">
+{% csrf_token %}
+<button class="btn btn-danger" type="submit">Yes</button>
+<a href="{% url 'product_list' %}" class="btn btn-secondary">Cancel</a>
+</form>
+
+
+{% endblock %}
